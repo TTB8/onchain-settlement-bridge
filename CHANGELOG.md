@@ -36,3 +36,8 @@ The first version, 0.1.0, not released yet.
 - **Docs**: twelve design decision records, package READMEs, and the community files.
 
 [Unreleased]: https://github.com/TTB8/onchain-settlement-bridge/commits/main
+
+### Security
+
+- pnpm refuses package versions published less than a day ago (`minimumReleaseAge: 1440` in
+  `pnpm-workspace.yaml`), so a hijacked release cannot reach an install before it is pulled.
