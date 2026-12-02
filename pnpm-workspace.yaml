@@ -10,3 +10,7 @@ onlyBuiltDependencies:
   - '@prisma/engines'
   - esbuild
   - prisma
+
+# Supply-chain delay: pnpm will not install a package version published less than a day ago, so a
+# freshly hijacked release cannot land in the lockfile or an install before it is noticed and pulled.
+minimumReleaseAge: 1440
