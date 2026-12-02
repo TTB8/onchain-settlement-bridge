@@ -13,18 +13,18 @@
     "@bridge/chain": "workspace:*",
     "@bridge/db": "workspace:*",
     "@bridge/engine": "workspace:*",
-    "@nestjs/common": "11.2.11",
-    "@nestjs/core": "11.2.11",
+    "@nestjs/common": "11.2.12",
+    "@nestjs/core": "11.2.12",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2",
     "ts-node": "10.9.2",
     "tsconfig-paths": "4.2.0"
   },
   "devDependencies": {
-    "@nestjs/testing": "11.2.11",
+    "@nestjs/testing": "11.2.12",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.15",
-    "viem": "2.58.4"
+    "viem": "2.58.8"
   }
 }
